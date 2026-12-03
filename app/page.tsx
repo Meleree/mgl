@@ -73,6 +73,11 @@ const projects: Project[] = [
     category: "Servicios Profesionales",
     image: "/portfolio/mini-cande.png",
     href: "https://candelahor.vercel.app/",
+  },  {
+    title: "Escuela de pilotos",
+    category: "Servicios Profesionales",
+    image: "/portfolio/mini-edp.png",
+    href: "https://dprescueladepilotos.com/",
   },
 ];
 
